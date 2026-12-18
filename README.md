@@ -5,7 +5,7 @@
 
 2025 천안시 데이터 분석 아이디어 경진대회 출품 · 4인 팀(조장)
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/38983f9aaedb80099df7f392b0f401a5)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/53783f9aaedb82cdbbd401ff949db8dd)**
 **발표 자료 → [Google Drive](https://drive.google.com/drive/folders/1r4g-BunKFuZUjjXKP1kFFAB2y5_LREpA)**
 
 ## 핵심 포인트
